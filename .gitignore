@@ -1,0 +1,37 @@
+# Environment variables - NEVER commit these
+.env
+.env.local
+.env.*.local
+*.env
+
+# Logs
+*.log
+*.txt
+proxy.log
+proxy.err
+proxy_stderr.log
+proxy_stdout.log
+fakeerr.txt
+fakelog.txt
+opencode_err.txt
+opencode_out.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+tmp-agent-test/
+temp_*.js
+test_*.json

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "localproxy": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Local Proxy",
+      "options": {
+        "baseURL": "http://127.0.0.1:4000/v1",
+        "apiKey": "sk-local"
+      },
+      "models": {
+        "deepseek-v4": {
+          "name": "DeepSeek V4 (Planner)",
+          "limit": { "context": 131072, "output": 8192 }
+        },
+        "gpt-oss-120b": {
+          "name": "GPT-OSS 120B (Builder)",
+          "limit": { "context": 131072, "output": 8192 }
+        }
+      }
+    }
+  },
+  "agent": {
+    "plan": {
+      "model": "localproxy/deepseek-v4",
+      "permission": { "edit": "deny", "bash": "deny" }
+    },
+    "build": {
+      "model": "localproxy/gpt-oss-120b"
+    }
+  },
+  "model": "localproxy/gpt-oss-120b"
+}

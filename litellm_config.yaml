@@ -1,0 +1,13 @@
+model_list:
+  - model_name: deepseek-v4
+    litellm_params:
+      model: deepseek/deepseek-chat
+      api_key: ${DEEPSEEK_API_KEY}
+  - model_name: gpt-oss-120b
+    litellm_params:
+      model: nvidia_nim/openai/gpt-oss-120b
+      api_key: ${NVIDIA_NIM_API_KEY}
+
+router:
+  host: "0.0.0.0"
+  port: 4000
